@@ -132,7 +132,9 @@ A digital security lock simulation implementing password verification, attempt t
 <td width="50%" valign="top">
 
 <h3 align="center">NirbhayMind</h3>
-<img src="./assets/digitallock.png" width="90"/>
+<p align="center">
+  <img src="./assets/NirbhayMind_circular_logo_clean.png" width="100" alt="NirbhayMind Logo"/>
+</p>
 <p align="center">
 A distress monitoring and well-being platform designed to support early identification of emotional distress through scheduled check-ins and mood tracking.
 </p>
@@ -156,7 +158,9 @@ A distress monitoring and well-being platform designed to support early identifi
 <td width="50%" valign="top">
 
 <h3 align="center">ManRaksha</h3>
-<img src="./assets/ManRaksha_logo.png" width="90"/>
+<p align="center">
+  <img src="./assets/ManRaksha_logo.png" width="100" alt="ManRaksh Logo"/>
+</p>
 <p align="center">
 A technology-driven platform focused on disability rights, accessibility and empowering individuals through information and digital support.
 </p>
