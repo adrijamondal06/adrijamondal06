@@ -8,4 +8,93 @@
 
 
 
+<br/>
+
+<div align="center">
+
+✧ ━━━━━━━━━━━━━━━ ☾ ━━━━━━━━━━━━━━━ ✧
+
+</div>
+
+<br/>
+<h1 align="center">✧ &nbsp; ABOUT ME  &nbsp; ✧</h1>
+
+<p align="centre">
+Hello! I'm <b>Adrija</b>, a Computer Science and Engineering student interested in software development, creative problem-solving and building meaningful applications.
+</p>
+
+<p align="centre">
+I enjoy exploring how things work, experimenting with new technologies, and turning ideas into something tangible.
+</p>
+
+<br/>
+
+<p align="left">
+✦ &nbsp; Computer Science & Engineering student<br/>
+✦ &nbsp; Interested in software development<br/>
+✦ &nbsp; Exploring creative applications of technology<br/>
+✦ &nbsp; Always curious, always learning
+</p>
+
+<br/>
+
+<div align="center">
+
+✧ ━━━━━━━━━━━━━━━ ☾ ━━━━━━━━━━━━━━━ ✧
+
+</div>
+
+<br/>
+
+<h1 align="center">✧ &nbsp; TECHNOLOGIES & TOOLS &nbsp; ✧</h1>
+
+<p align="center">
+
+</p>
+
+<br/>
+
+
+<h3 align="center">LANGUAGES</h3>
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=python,c,java,cpp&theme=dark" height="48" alt="Python, C, Java and C++"/>
+
+  <br/>
+ 
+<p align="center">
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/Xilinx/Image-Collateral/main/xilinx-logo.png"
+    height="35"
+    alt="Xilinx logo"
+  />
+</p>
+
+
+</p>
+
+</p>
+
+<h3 align="center">FRAMEWORKS & DEVELOPMENT</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nodejs,fastapi,qt&theme=dark" height="48" alt="React, Node.js, FastAPI and Qt"/>
+</p>
+
+<h3 align="center">DATABASES & TOOLS</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,git,github,vscode&theme=dark" height="48" alt="PostgreSQL, Git, GitHub and VS Code"/>
+</p>
+
+
+<br/>
+
+<div align="center">
+
+✧ ━━━━━━━━━━━━━━━ ☾ ━━━━━━━━━━━━━━━ ✧
+
+</div>
+
+<br/>
 
