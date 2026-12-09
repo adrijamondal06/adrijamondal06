@@ -98,3 +98,113 @@ I enjoy exploring how things work, experimenting with new technologies, and turn
 
 <br/>
 
+<div align="center">
+
+<h1>✧ &nbsp; PROJECTS &nbsp; ✧</h1>
+
+<p>A selection of projects exploring software, technology and creative problem-solving.</p>
+
+</div>
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">DigitalLock</h3>
+
+<p align="center">
+A digital security lock simulation implementing password verification, attempt tracking, lockout mechanisms and reset functionality.
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/VHDL-777BB4?style=flat-square&logoColor=white"/>
+<img src="https://img.shields.io/badge/Xilinx-6B5B95?style=flat-square&logoColor=white"/>
+<img src="https://img.shields.io/badge/Software Prototype-483D8B?style=flat-square"/>
+<img src="https://img.shields.io/badge/PySide6-8A7BB5?style=flat-square"/>
+</p>
+
+<p align="center">
+<a href="https://github.com/adrijamondal06/Digital-Lock-System-VHDL">View Project ↗</a>
+</p>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3 align="center">NirbhayMind</h3>
+
+<p align="center">
+A distress monitoring and well-being platform designed to support early identification of emotional distress through scheduled check-ins and mood tracking.
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Node.js-6B5B95?style=flat-square"/>
+<img src="https://img.shields.io/badge/Express-604268?style=flat-square"/>
+<img src="https://img.shields.io/badge/Gemini_AI-7E5F96?style=flat-square"/>
+<img src="https://img.shields.io/badge/Vite-777BB4?style=flat-square"/>
+<img src="https://img.shields.io/badge/React-8A7BB5?style=flat-square"/>
+</p>
+
+<p align="center">
+<a href="https://github.com/ankita06nandy/NirbhayMind">View Project ↗</a>
+</p>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">ManRaksh</h3>
+
+<p align="center">
+A technology-driven platform focused on disability rights, accessibility and empowering individuals through information and digital support.
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/React-777BB4?style=flat-square"/>
+<img src="https://img.shields.io/badge/FastAPI-6B5B95?style=flat-square"/>
+<img src="https://img.shields.io/badge/JavaScript-8A7BB5?style=flat-square"/>
+<img src="https://img.shields.io/badge/XGBoost-604268?style=flat-square"/>
+</p>
+
+<p align="center">
+<a href="https://github.com/ankita06nandy/ManRaksh">View Project ↗</a>
+</p>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3 align="center">RightsQuest</h3>
+
+<p align="center">
+A project exploring digital solutions for disability rights awareness and accessibility, with a focus on making essential information more approachable.
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Express-604268?style=flat-square"/>
+<img src="https://img.shields.io/badge/React-8A7BB5?style=flat-square"/>
+<img src="https://img.shields.io/badge/Vite-6B5B95?style=flat-square"/>
+<img src="https://img.shields.io/badge/MongoDB-777BB4?style=flat-square"/>
+</p>
+
+<p align="center">
+<a href="https://github.com/ankita06nandy/RightsQuest">View Project ↗</a>
+</p>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<div align="center">
+
+✧ ━━━━━━━━━━━━━━━ ☾ ━━━━━━━━━━━━━━━ ✧
+
+</div>
+
+<br/>
+
+
