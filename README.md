@@ -111,7 +111,9 @@ I enjoy working at the intersection of technology and design, where logical thin
 <td width="50%" valign="top">
 
 <h3 align="center">Digital Locking System</h3>
-<img src="./assets/blue_lock_black_circle_transparent.png" width="100" alt="DigitalLock Logo"/>
+<div align="center">
+ <img src="./assets/blue_lock_black_circle_transparent.png" width="110" alt="DigitalLock Logo"/>
+</div>
 <p align="center">
 A digital security lock simulation implementing password verification, attempt tracking, lockout mechanisms and reset functionality.
 </p>
@@ -132,6 +134,7 @@ A digital security lock simulation implementing password verification, attempt t
 <td width="50%" valign="top">
 
 <h3 align="center">NirbhayMind</h3>
+<br/>
 <p align="center">
   <img src="./assets/NirbhayMind_circular_logo_clean.png" width="100" alt="NirbhayMind Logo"/>
 </p>
