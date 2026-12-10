@@ -20,19 +20,19 @@
 <h1 align="center">✧ &nbsp; ABOUT ME  &nbsp; ✧</h1>
 
 <p align="centre">
-Hello! I'm <b>Adrija</b>, a Computer Science and Engineering student interested in software development, creative problem-solving and building meaningful applications.
+Hello! I'm <b>Adrija</b>, a Computer Science and Engineering student with an interest in software development, UI/UX design, and creative problem-solving.
 </p>
 
 <p align="centre">
-I enjoy exploring how things work, experimenting with new technologies, and turning ideas into something tangible.
+I enjoy working at the intersection of technology and design, where logical thinking meets visual creativity. From developing applications and exploring new technologies to experimenting with interfaces, layouts, and digital aesthetics. I love turning ideas into something tangible.
 </p>
 
 <br/>
 
 <p align="left">
-✦ &nbsp; Computer Science & Engineering student<br/>
-✦ &nbsp; Interested in software development<br/>
-✦ &nbsp; Exploring creative applications of technology<br/>
+✦ &nbsp; Computer Science Engineering student<br/>
+✦ &nbsp; Interested in software development & UI/UX Design<br/>
+✦ &nbsp; Exploring Creative Design and Digital Experiences<br/>
 ✦ &nbsp; Always curious, always learning
 </p>
 
@@ -79,12 +79,12 @@ I enjoy exploring how things work, experimenting with new technologies, and turn
 
 <h3 align="center">FRAMEWORKS & DEVELOPMENT</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nodejs,fastapi,qt&theme=dark" height="48" alt="React, Node.js, FastAPI and Qt"/>
+  <img src="https://skillicons.dev/icons?i=react,nodejs,fastapi,vite,express&theme=dark" height="48" alt="React, Node.js, FastAPI, Vite and Express"/>
 </p>
 
 <h3 align="center">DATABASES & TOOLS</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,git,github,vscode&theme=dark" height="48" alt="PostgreSQL, Git, GitHub and VS Code"/>
+  <img src="https://skillicons.dev/icons?i=postgres,git,github,vscode,mongodb&theme=dark" height="48" alt="PostgreSQL, Git, GitHub, VS Code and MongoDB"/>
 </p>
 
 
@@ -212,3 +212,20 @@ A project exploring digital solutions for disability rights awareness and access
 <br/>
 
 
+
+
+
+
+
+
+
+
+<br/>
+
+</div>
+
+<div align="center">
+
+✧ ━━━━━━━━━━━━━━━ ☾ ━━━━━━━━━━━━━━━ ✧
+
+</div>
