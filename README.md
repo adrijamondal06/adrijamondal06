@@ -212,20 +212,3 @@ A project exploring digital solutions for disability rights awareness and access
 <br/>
 
 
-
-
-
-
-
-
-
-
-<br/>
-
-</div>
-
-<div align="center">
-
-✧ ━━━━━━━━━━━━━━━ ☾ ━━━━━━━━━━━━━━━ ✧
-
-</div>
