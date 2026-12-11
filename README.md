@@ -216,9 +216,26 @@ A project exploring digital solutions for disability rights awareness and access
 </div>
 
 <br/>
+<br/>
+
+<div align="center">
+
+<h2>✦ A CONSTELLATION OF CONTRIBUTIONS ✦</h2>
 
 
 <p align="center">
   <img src="assets/star-trail.svg" alt="Celestial contribution star animation" width="100%" />
 </p>
+<p>
+  <i>An animated trace of my coding journey, one contribution at a time.</i>
+</p>
 
+</div>
+
+<br/>
+
+<div align="center">
+
+✧ ━━━━━━━━━━━━━━━ ☾ ━━━━━━━━━━━━━━━ ✧
+
+</div>
