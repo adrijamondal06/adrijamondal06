@@ -66,7 +66,7 @@ export const basePalettes = {
       "#C8A2FF",
       "#E8D9FF",
     ],
-    colorSnake: "#C8A2FF",
+    colorSnake: "#D4AF70",
   },
 };
 
