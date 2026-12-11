@@ -206,6 +206,9 @@ A project exploring digital solutions for disability rights awareness and access
 
 <br/>
 
+
+
+
 <div align="center">
 
 ✧ ━━━━━━━━━━━━━━━ ☾ ━━━━━━━━━━━━━━━ ✧
@@ -214,4 +217,8 @@ A project exploring digital solutions for disability rights awareness and access
 
 <br/>
 
+
+<p align="center">
+  <img src="assets/star-trail.svg" alt="Celestial contribution star animation" width="100%" />
+</p>
 
