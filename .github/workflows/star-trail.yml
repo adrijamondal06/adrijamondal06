@@ -1,0 +1,30 @@
+
+name: Generate Celestial Star Preview
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate star animation
+        uses: ./star-trail
+        with:
+          github_user_name: adrijamondal06
+          outputs: |
+            preview.svg?palette=starlight
+
+      - name: Upload preview
+        uses: actions/upload-artifact@v4
+        with:
+          name: celestial-star-preview
+          path: preview.svg
+          if-no-files-found: error
