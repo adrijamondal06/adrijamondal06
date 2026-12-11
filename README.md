@@ -110,7 +110,7 @@ I enjoy working at the intersection of technology and design, where logical thin
 <tr>
 <td width="50%" valign="top">
 
-<h3 align="center">Digital Locking System</h3>
+<h3 align="center"><i>Digital Locking System</i></h3>
 <div align="center">
  <img src="./assets/blue_lock_black_circle_transparent.png" width="110" alt="DigitalLock Logo"/>
 </div>
@@ -133,7 +133,7 @@ A digital security lock simulation implementing password verification, attempt t
 
 <td width="50%" valign="top">
 
-<h3 align="center">NirbhayMind</h3>
+<h3 align="center"><i>NirbhayMind</i></h3>
 <br/>
 <p align="center">
   <img src="./assets/NirbhayMind_circular_logo_clean.png" width="100" alt="NirbhayMind Logo"/>
@@ -160,7 +160,7 @@ A distress monitoring and well-being platform designed to support early identifi
 <tr>
 <td width="50%" valign="top">
 
-<h3 align="center">ManRaksha</h3>
+<h3 align="center"><i>ManRaksha</i></h3>
 <p align="center">
   <img src="./assets/ManRaksha_logo.png" width="100" alt="ManRaksh Logo"/>
 </p>
@@ -183,7 +183,7 @@ A technology-driven platform focused on disability rights, accessibility and emp
 
 <td width="50%" valign="top">
 
-<h3 align="center">RightsQuest</h3>
+<h3 align="center"><i>RightsQuest</i></h3>
 
 <p align="center">
 A project exploring digital solutions for disability rights awareness and accessibility, with a focus on making essential information more approachable.
